@@ -1,0 +1,10 @@
+[package]
+name = "rforge"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+btor = { path = "../btor-rs" }
+giputils = { path = "../giputils" }
+logicrs = { path = "../logicrs" }
+rslang = { path = "../../../rslang" }
